@@ -1,0 +1,101 @@
+Customer_ID	Age	Gender	City	Education	Occupation	Annual_Income_INR	Monthly_Spending_INR	Purchase_Frequency_Per_Month	Preferred_Category	Customer_Segment	Membership
+CUST001	58	Female	Nagpur	Diploma	Private Employee	40000	1840	12	Electronics	Premium	Yes
+CUST002	55	Male	Nagpur	Diploma	Self-employed	120000	5715	10	Electronics	Premium	Yes
+CUST003	63	Female	Nagpur	Postgraduate	Self-employed	178000	37080	5	Electronics	Budget	No
+CUST004	39	Female	Mumbai	High School	Business	83000	6417	2	Groceries	Regular	No
+CUST005	20	Female	Mumbai	Graduate	Homemaker	129000	21761	10	Groceries	Premium	Yes
+CUST006	63	Male	Kolhapur	High School	Private Employee	29000	1478	14	Electronics	Regular	No
+CUST007	47	Male	Aurangabad	Graduate	Private Employee	174000	41792	11	Groceries	Premium	Yes
+CUST008	56	Other	Nagpur	Diploma	Business	174000	14106	7	Groceries	Premium	Yes
+CUST009	61	Male	Nagpur	High School	Government Employee	95000	23017	7	Groceries	Budget	Yes
+CUST010	54	Female	Delhi	Postgraduate	Private Employee	92000	8374	5	Clothing	Budget	No
+CUST011	65	Other	Delhi	Graduate	Private Employee	161000	22994	3	Home & Kitchen	Regular	Yes
+CUST012	21	Male	Delhi	High School	Business	40000	3067	7	Home & Kitchen	Regular	No
+CUST013	53	Male	Hyderabad	Graduate	Homemaker	14000	2845	6	Electronics	Regular	No
+CUST014	28	Other	Kolhapur	Diploma	Self-employed	128000	5219	15	Electronics	Premium	No
+CUST015	58	Male	Aurangabad	Diploma	Self-employed	141000	26247	13	Home & Kitchen	Budget	No
+CUST016	49	Female	Kolhapur	Diploma	Student	16000	1069	4	Home & Kitchen	Budget	Yes
+CUST017	64	Other	Nashik	Diploma	Homemaker	136000	32074	8	Home & Kitchen	Budget	No
+CUST018	51	Male	Hyderabad	Diploma	Homemaker	167000	23639	5	Beauty	Premium	No
+CUST019	46	Male	Nagpur	High School	Government Employee	144000	21363	1	Home & Kitchen	Premium	Yes
+CUST020	55	Other	Pune	Diploma	Student	68000	2837	15	Electronics	Regular	Yes
+CUST021	50	Female	Nagpur	Diploma	Homemaker	72000	7692	15	Home & Kitchen	Premium	No
+CUST022	33	Male	Mumbai	High School	Homemaker	133000	31095	7	Groceries	Regular	No
+CUST023	47	Other	Mumbai	High School	Business	25000	5040	12	Groceries	Budget	Yes
+CUST024	30	Male	Delhi	Diploma	Government Employee	60000	10122	8	Clothing	Budget	No
+CUST025	53	Other	Pune	High School	Private Employee	37000	1929	3	Beauty	Regular	No
+CUST026	31	Male	Delhi	High School	Business	114000	29250	5	Beauty	Regular	No
+CUST027	62	Female	Nashik	Diploma	Government Employee	154000	30622	4	Electronics	Premium	Yes
+CUST028	65	Other	Bengaluru	Diploma	Student	92000	4942	9	Electronics	Budget	Yes
+CUST029	56	Male	Delhi	High School	Self-employed	29000	5859	4	Home & Kitchen	Premium	Yes
+CUST030	57	Other	Chennai	Graduate	Government Employee	32000	4499	4	Sports	Premium	No
+CUST031	33	Other	Kolhapur	Postgraduate	Government Employee	79000	10664	15	Electronics	Budget	No
+CUST032	57	Male	Hyderabad	Diploma	Self-employed	156000	43533	5	Clothing	Regular	Yes
+CUST033	33	Female	Hyderabad	Graduate	Self-employed	106000	11490	13	Sports	Premium	Yes
+CUST034	60	Other	Mumbai	Diploma	Government Employee	153000	17113	2	Electronics	Premium	Yes
+CUST035	35	Other	Aurangabad	Diploma	Homemaker	84000	15553	11	Groceries	Premium	No
+CUST036	34	Female	Kolhapur	High School	Student	25000	1553	6	Clothing	Premium	No
+CUST037	28	Female	Hyderabad	High School	Student	125000	21550	2	Sports	Budget	Yes
+CUST038	41	Female	Nashik	High School	Government Employee	161000	27789	6	Electronics	Regular	Yes
+CUST039	61	Female	Hyderabad	Postgraduate	Self-employed	75000	15004	12	Clothing	Budget	Yes
+CUST040	29	Other	Aurangabad	Postgraduate	Homemaker	117000	5376	14	Sports	Budget	No
+CUST041	28	Male	Bengaluru	Diploma	Private Employee	39000	5140	14	Beauty	Regular	No
+CUST042	32	Male	Delhi	Graduate	Government Employee	69000	3151	14	Electronics	Regular	No
+CUST043	59	Other	Aurangabad	High School	Student	142000	19301	15	Groceries	Budget	No
+CUST044	20	Female	Aurangabad	Postgraduate	Self-employed	39000	7143	9	Electronics	Regular	Yes
+CUST045	34	Male	Hyderabad	Diploma	Government Employee	23000	4832	7	Electronics	Premium	No
+CUST046	57	Male	Kolhapur	Graduate	Homemaker	92000	18327	7	Groceries	Regular	No
+CUST047	53	Other	Delhi	Diploma	Self-employed	44000	3785	10	Groceries	Regular	Yes
+CUST048	37	Other	Chennai	Graduate	Business	85000	7687	8	Beauty	Premium	Yes
+CUST049	50	Other	Nashik	High School	Government Employee	133000	30656	9	Sports	Premium	No
+CUST050	23	Male	Nagpur	Diploma	Student	72000	14505	1	Clothing	Regular	Yes
+CUST051	47	Other	Nagpur	Postgraduate	Business	118000	29815	7	Clothing	Budget	Yes
+CUST052	24	Other	Hyderabad	Postgraduate	Student	120000	11102	9	Clothing	Budget	No
+CUST053	26	Other	Chennai	Graduate	Business	130000	26028	10	Sports	Premium	No
+CUST054	53	Other	Bengaluru	Postgraduate	Government Employee	126000	32171	13	Clothing	Premium	No
+CUST055	51	Female	Bengaluru	High School	Homemaker	136000	25897	5	Clothing	Regular	No
+CUST056	38	Male	Nagpur	Postgraduate	Homemaker	150000	8900	3	Sports	Budget	Yes
+CUST057	44	Female	Delhi	High School	Private Employee	116000	13851	14	Beauty	Regular	Yes
+CUST058	54	Female	Kolhapur	Postgraduate	Business	109000	16837	9	Sports	Premium	Yes
+CUST059	49	Female	Pune	Postgraduate	Government Employee	68000	7174	11	Sports	Regular	Yes
+CUST060	47	Other	Pune	Postgraduate	Self-employed	44000	12116	10	Sports	Budget	Yes
+CUST061	59	Female	Nashik	High School	Government Employee	121000	8780	7	Groceries	Budget	No
+CUST062	38	Female	Kolhapur	Postgraduate	Government Employee	98000	21824	14	Electronics	Regular	Yes
+CUST063	65	Female	Nagpur	High School	Homemaker	150000	7875	1	Electronics	Budget	Yes
+CUST064	19	Male	Bengaluru	High School	Self-employed	171000	13093	4	Beauty	Premium	No
+CUST065	41	Other	Mumbai	Diploma	Government Employee	54000	10012	2	Home & Kitchen	Budget	No
+CUST066	54	Other	Nagpur	High School	Self-employed	108000	14601	12	Sports	Budget	Yes
+CUST067	62	Other	Mumbai	High School	Government Employee	89000	21722	9	Beauty	Premium	No
+CUST068	22	Male	Delhi	Postgraduate	Student	141000	27552	7	Groceries	Premium	No
+CUST069	63	Other	Hyderabad	Graduate	Self-employed	51000	7370	13	Home & Kitchen	Regular	No
+CUST070	45	Male	Mumbai	Graduate	Business	163000	17019	4	Beauty	Premium	No
+CUST071	39	Female	Nashik	Postgraduate	Private Employee	19000	3014	6	Groceries	Regular	No
+CUST072	56	Other	Nagpur	High School	Private Employee	82000	14217	12	Beauty	Regular	Yes
+CUST073	62	Female	Bengaluru	High School	Student	133000	25937	5	Clothing	Regular	Yes
+CUST074	37	Other	Hyderabad	Graduate	Business	160000	20570	12	Home & Kitchen	Regular	No
+CUST075	62	Female	Nagpur	High School	Homemaker	128000	13442	4	Groceries	Budget	Yes
+CUST076	30	Female	Chennai	Graduate	Student	67000	14556	14	Clothing	Regular	Yes
+CUST077	41	Other	Hyderabad	Diploma	Government Employee	57000	6415	1	Electronics	Premium	No
+CUST078	62	Female	Mumbai	High School	Self-employed	44000	8495	5	Beauty	Regular	No
+CUST079	39	Female	Bengaluru	High School	Student	59000	16031	7	Beauty	Budget	Yes
+CUST080	27	Female	Mumbai	Diploma	Student	50000	11733	9	Beauty	Premium	Yes
+CUST081	51	Female	Kolhapur	Postgraduate	Government Employee	109000	16145	10	Home & Kitchen	Budget	Yes
+CUST082	31	Other	Mumbai	Diploma	Private Employee	172000	15591	3	Home & Kitchen	Budget	Yes
+CUST083	18	Other	Bengaluru	Graduate	Student	116000	17182	4	Groceries	Premium	No
+CUST084	62	Male	Kolhapur	Diploma	Business	128000	7306	2	Home & Kitchen	Budget	Yes
+CUST085	35	Male	Kolhapur	Graduate	Business	48000	2742	2	Beauty	Premium	No
+CUST086	62	Other	Hyderabad	Postgraduate	Business	115000	30617	2	Home & Kitchen	Budget	No
+CUST087	65	Male	Mumbai	Diploma	Homemaker	94000	17379	14	Home & Kitchen	Premium	Yes
+CUST088	61	Male	Bengaluru	Postgraduate	Government Employee	80000	14263	3	Home & Kitchen	Regular	No
+CUST089	23	Female	Aurangabad	High School	Private Employee	132000	16303	6	Beauty	Premium	No
+CUST090	36	Other	Pune	Postgraduate	Student	114000	26819	6	Groceries	Regular	Yes
+CUST091	43	Male	Hyderabad	Postgraduate	Business	143000	34031	1	Clothing	Premium	No
+CUST092	57	Male	Nagpur	Graduate	Self-employed	139000	26423	3	Groceries	Regular	No
+CUST093	25	Other	Nagpur	Diploma	Government Employee	19000	5197	9	Electronics	Premium	No
+CUST094	23	Male	Bengaluru	High School	Homemaker	69000	19191	14	Clothing	Regular	No
+CUST095	50	Female	Bengaluru	Diploma	Business	81000	11317	9	Clothing	Regular	Yes
+CUST096	56	Male	Mumbai	Graduate	Business	142000	31113	6	Home & Kitchen	Regular	Yes
+CUST097	36	Other	Bengaluru	Diploma	Business	88000	21207	9	Beauty	Regular	No
+CUST098	53	Female	Nagpur	Diploma	Self-employed	151000	19710	7	Clothing	Regular	Yes
+CUST099	38	Female	Delhi	Diploma	Business	133000	27830	1	Clothing	Premium	No
+CUST100	24	Female	Pune	Diploma	Business	124000	7927	14	Sports	Budget	Yes
